@@ -22,7 +22,8 @@
 | ------------- |:-------------:| --------:|
 | id      | int | pk    |
 |admin_id | int| fk, nn|
-|pldege_goal| int| nn|
+|pledge_goal| int| nn|
+|pledge_total | int | nn |
 |title | str | nn, u|
 |subtitle | str | nn |
 |category | str | nn |

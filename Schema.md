@@ -8,7 +8,7 @@
 | email | str      |    nn, u    |
 |session_token | str | nn, u |
 |password_digest| str | nn |
-|picture|str  |  |
+|picture_url|str  |  |
 |biography| txt |  |
 |location| str |  |
 |time_zone| int |  |
@@ -32,6 +32,7 @@
 | location | str | nn | 
 | story | txt | |
 | approved | boolean | nn |
+| asset_urls | text| array: true, default: []|
 
 * `admin_id` references `user` table
 * `belongs_to` a `user`

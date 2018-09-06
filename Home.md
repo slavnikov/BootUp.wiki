@@ -1,4 +1,4 @@
-BootUp Design Documents
+Welcome to the BootUp application documentation wiki.
 
 # BootUp Design Documents
 * [Schema](wiki/schema)

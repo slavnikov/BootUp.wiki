@@ -31,7 +31,6 @@
 | country | str | nn | 
 | story | txt | nn |
 | end_date | date | nn |
-| finished | boolean | nn |
 
 * `admin_id` references `user` table
 * `belongs_to` a `user`

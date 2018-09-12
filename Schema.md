@@ -23,16 +23,15 @@
 | id      | int | pk    |
 |admin_id | int| fk, nn|
 |pledge_goal| int| nn|
-|pledge_total | int | nn |
 |title | str | nn, u|
 |subtitle | str | nn |
 |category | str | nn |
 |subcategory | str | | 
-|description | txt | nn |
-| location | str | nn | 
-| story | txt | |
+|subtitle | txt | nn |
+| country | str | nn | 
+| story | txt | nn |
+| end_date | date | nn |
 | approved | boolean | nn |
-| asset_urls | text| array: true, default: []|
 
 * `admin_id` references `user` table
 * `belongs_to` a `user`
